@@ -1,0 +1,304 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "energy.chargee",
+    "module": "data-sparky",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "data-chargee-device",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-annotations",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-di",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.5.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "data-sparky-metadata.jar",
+          "url": "data-sparky-0.0.28.jar",
+          "size": 8388,
+          "sha512": "a9bcedec18a3cfe13f9d12596af29329da8613b356123690b3cd8cd84d4137f5c1d4235d39eedf4545375781a3d0618afd5b0df564b1121bedfa0f1c892550a7",
+          "sha256": "f5b8f123adf9ee52a5f692709d5159db923bffdefb198ffa24d1e8aee01bc300",
+          "sha1": "9d1e37a1267c769e9796278fdb98250e9cd02b93",
+          "md5": "608c4dbeb248d4d9ea62c75e7879b8c8"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "data-sparky-kotlin-sources.jar",
+          "url": "data-sparky-0.0.28-sources.jar",
+          "size": 5672,
+          "sha512": "3341187763a03d912f3649deee5b853ceafec5d2339ae1f87556606118cb93bd11e3c8dc77116f3ad390288494ea18fcbc5864d90aecdce927edd6d73324e5b0",
+          "sha256": "630a0d328e77f87acd9c1370c44860faabe87f996197eb6f55bed44fc30ce7f9",
+          "sha1": "a4b50b73209dd29175be0d1569accb3a0cb71936",
+          "md5": "9b420071e22fc30098f23818f975f898"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iosarm64/0.0.28/data-sparky-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iosarm64/0.0.28/data-sparky-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iosarm64/0.0.28/data-sparky-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iossimulatorarm64/0.0.28/data-sparky-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iossimulatorarm64/0.0.28/data-sparky-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iossimulatorarm64/0.0.28/data-sparky-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iosx64/0.0.28/data-sparky-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iosx64/0.0.28/data-sparky-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-sparky-iosx64/0.0.28/data-sparky-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../data-sparky-jvm/0.0.28/data-sparky-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../data-sparky-jvm/0.0.28/data-sparky-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../data-sparky-jvm/0.0.28/data-sparky-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-sparky-jvm",
+        "version": "0.0.28"
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "energy.chargee",
+    "module": "data-flint",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "data-chargee-device",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-annotations",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-di",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.5.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "data-flint-metadata.jar",
+          "url": "data-flint-0.0.28.jar",
+          "size": 4105,
+          "sha512": "b49af8798ab18df63d2deed6ea7def706ccfb9c7407c29690c23a093d027e60f50dbc67d66ff6d537b438b287f613cf797da9cd0c53203dba35943063add50f0",
+          "sha256": "b3bd8c3792ca2817660fafbe6b085281fb92858d126bdc73625faf5f5a732eb6",
+          "sha1": "8c75b46bd5d51c1a6fe082ebe197d69b472b372b",
+          "md5": "d8864c728d39a946349297d43c7a62bd"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "data-flint-kotlin-sources.jar",
+          "url": "data-flint-0.0.28-sources.jar",
+          "size": 2863,
+          "sha512": "85ce8fdc811a4c61374b08594a25ee41d24b4098881a018597b240be1f3afc5f3260db7c61d69ea35f33403aa1688518e97ab8d635f1c224822986c9693dc1e7",
+          "sha256": "045c98794a0d75cfce479e5c55be9343df45c947bb9baeb5a5beca53dd64aeb0",
+          "sha1": "9f802d14288edfe817ca0f91ff72f61b085ee2b9",
+          "md5": "9c3bcf5b8dd0099115081efa0108fb96"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iosarm64/0.0.28/data-flint-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iosarm64/0.0.28/data-flint-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iosarm64/0.0.28/data-flint-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iossimulatorarm64/0.0.28/data-flint-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iossimulatorarm64/0.0.28/data-flint-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iossimulatorarm64/0.0.28/data-flint-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iosx64/0.0.28/data-flint-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iosx64/0.0.28/data-flint-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../data-flint-iosx64/0.0.28/data-flint-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../data-flint-jvm/0.0.28/data-flint-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../data-flint-jvm/0.0.28/data-flint-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../data-flint-jvm/0.0.28/data-flint-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "data-flint-jvm",
+        "version": "0.0.28"
+      }
+    }
+  ]
+}

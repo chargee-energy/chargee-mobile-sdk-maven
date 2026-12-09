@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../discovery-mdns/0.0.28/discovery-mdns-0.0.28.module",
+    "group": "energy.chargee",
+    "module": "discovery-mdns",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "discovery-core",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-mdns.aar",
+          "url": "discovery-mdns-android-0.0.28.aar",
+          "size": 22755,
+          "sha512": "9c5d09fbb8d7813fc474600ef55ebfbb2cd93b831fe84dec2ff1a94c8b905f2c528d258240ba268d3eea31dc7d30cacaf90cdaa4b25eed262eaceb725fee9dff",
+          "sha256": "d34b6cd3bfddf7f0ad919481e61f8374fe0a6cae72de500263f10ee0c0a8d784",
+          "sha1": "922a53f24aca388fbc8833f209d6b2fa584e0682",
+          "md5": "31001c4f70724518e451245100b15e1e"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "discovery-core",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.10.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-di",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-mdns.aar",
+          "url": "discovery-mdns-android-0.0.28.aar",
+          "size": 22755,
+          "sha512": "9c5d09fbb8d7813fc474600ef55ebfbb2cd93b831fe84dec2ff1a94c8b905f2c528d258240ba268d3eea31dc7d30cacaf90cdaa4b25eed262eaceb725fee9dff",
+          "sha256": "d34b6cd3bfddf7f0ad919481e61f8374fe0a6cae72de500263f10ee0c0a8d784",
+          "sha1": "922a53f24aca388fbc8833f209d6b2fa584e0682",
+          "md5": "31001c4f70724518e451245100b15e1e"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "discovery-mdns-android-sources.jar",
+          "url": "discovery-mdns-android-0.0.28-sources.jar",
+          "size": 3881,
+          "sha512": "9b9994df3b204e2962c0626f78b7211d2a13810b77dd8ab186ec898bd6013729f7ab4e687050930e1c05df869b3006dfc3037cbf14c7c25829ff97f7167d6dcb",
+          "sha256": "dd40b3eec02611be7d5828c34b1a9adedaa954bf71242edd16f617897b1deea0",
+          "sha1": "0667dfbbf02dac68060e35e789e5225bd8e5e2c4",
+          "md5": "c418a790cce41a629e4bae59466529dc"
+        }
+      ]
+    }
+  ]
+}

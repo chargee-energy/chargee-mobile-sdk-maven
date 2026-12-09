@@ -1,0 +1,347 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "energy.chargee",
+    "module": "discovery-mdns",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "discovery-core",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-di",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-mdns-metadata.jar",
+          "url": "discovery-mdns-0.0.28.jar",
+          "size": 2589,
+          "sha512": "cea275e7a77ac532e5f3ddbc4fd657935dbefe39508af90dc69906871450f6aeb9c330e02d1bb0971d59eb291d1aa562828690cfaecd72da31a2da56ea7f2624",
+          "sha256": "84dc765851513dc93fe87e5716effddc5b0a38e99a5b3a3a8fde23cca0dc1841",
+          "sha1": "f116f99b4ace14116eed8676aada795476163f74",
+          "md5": "24f430b6f98fafe48d466c4ad720bf49"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "discovery-mdns-kotlin-sources.jar",
+          "url": "discovery-mdns-0.0.28-sources.jar",
+          "size": 4168,
+          "sha512": "029be37cc3fe641a0c1ab8793de89ab1c15e6a17de2e1eb3f70c9fe124d00bad4c0a6f0b5bb33e97d0c72d0fe12df6de97df25929b51c4dfe049860c9852830e",
+          "sha256": "f7a0990b3892cf450bccafd258b0c7ba61b2a983831dfc467f8a9c544f0358d6",
+          "sha1": "1e3f3277acd6ef8ca0dcd8266901e4a330e733a6",
+          "md5": "374513d004c061a20ab0f31c852a6aa7"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-android/0.0.28/discovery-mdns-android-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-android",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-android/0.0.28/discovery-mdns-android-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-android",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-android/0.0.28/discovery-mdns-android-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-android",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iosarm64/0.0.28/discovery-mdns-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iosarm64/0.0.28/discovery-mdns-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iosarm64/0.0.28/discovery-mdns-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iossimulatorarm64/0.0.28/discovery-mdns-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iossimulatorarm64/0.0.28/discovery-mdns-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iossimulatorarm64/0.0.28/discovery-mdns-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iosx64/0.0.28/discovery-mdns-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iosx64/0.0.28/discovery-mdns-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-iosx64/0.0.28/discovery-mdns-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-jvm/0.0.28/discovery-mdns-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-jvm/0.0.28/discovery-mdns-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-mdns-jvm/0.0.28/discovery-mdns-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-mdns-jvm",
+        "version": "0.0.28"
+      }
+    }
+  ]
+}

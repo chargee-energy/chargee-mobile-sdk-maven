@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../discovery-mdns/0.0.28/discovery-mdns-0.0.28.module",
+    "group": "energy.chargee",
+    "module": "discovery-mdns",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "discovery-core",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-di",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-mdns-iosArm64Main.klib",
+          "url": "discovery-mdns-iosarm64-0.0.28.klib",
+          "size": 23597,
+          "sha512": "8515355c0e53d2d1276c663ff5dbfe0f566ab730eacb960b7953041d21f05e2112643cf6dc97589852e4161207f0be11d3d5a8e63e95b00ad9e22a5f8eaff8a8",
+          "sha256": "4b310868534ee5680d26656cf8ca428035b7a78d2973af099b1bfba0f13bd420",
+          "sha1": "0a0a1d754ad39e9d60e4703d5adf0b18fa264828",
+          "md5": "2ba75730bbb70c005c3c11997fb90abd"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "discovery-mdns-iosarm64-sources.jar",
+          "url": "discovery-mdns-iosarm64-0.0.28-sources.jar",
+          "size": 4168,
+          "sha512": "0b139449f268bfbb8cd7a98ffba2fbb12cf28cbb68d91918256807daa339d37ebfa1955264d286943f7199b2423561476f96c3e54426c9f85989811851240222",
+          "sha256": "58ad3d584b065fa619d4db6e8d832c06586e05d227a9de4e218b900a2d788703",
+          "sha1": "9461f59f5c317be894da35447999c97aebf7ba04",
+          "md5": "d0d3975770ee767ebdf68a9c77c0773c"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "discovery-core",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-di",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-mdns-iosarm64-metadata.jar",
+          "url": "discovery-mdns-iosarm64-0.0.28-metadata.jar",
+          "size": 3083,
+          "sha512": "582390e53bc1ba32750d2fee24a30814fa5e9b2ef3caf52105d8e62ca81ff2aec07f1774df3cc0e289954871b5f01430ac1f98500b50326c02bf61c2b57e511c",
+          "sha256": "4a2ceddce949beaf00d7b8f0af6a00dc89a8482fbfc9f21cba9a05283f34af97",
+          "sha1": "e76bf746a8db2289e3d949d1dd4c2a0dfcd90e23",
+          "md5": "9dc3bb41743d84e58eb65fe99764cfd9"
+        }
+      ]
+    }
+  ]
+}

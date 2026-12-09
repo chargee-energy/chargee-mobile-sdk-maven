@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../data-sparky/0.0.28/data-sparky-0.0.28.module",
+    "group": "energy.chargee",
+    "module": "data-sparky",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "data-chargee-device",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "data-sparky-jvm.jar",
+          "url": "data-sparky-jvm-0.0.28.jar",
+          "size": 33162,
+          "sha512": "4469e6eec095223b4c75dd291a453a1ac5b713176ebe4ea78a68d785d5a9fc208a185c702855fdf814bb32e9e9844b893f10508dd6ff9d848a8ca85a133e4df4",
+          "sha256": "945365adf330c3aaa4a61fffee4736616cb1650d07f07fee96ff7e72bae70c42",
+          "sha1": "c01c60a5e5b46ae606993eaf776e95c6d47846b8",
+          "md5": "26a30154d2cf86c04a254e72cc653c9f"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "energy.chargee",
+          "module": "data-chargee-device",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-annotations",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-di",
+          "version": {
+            "requires": "0.0.28"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.5.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "data-sparky-jvm.jar",
+          "url": "data-sparky-jvm-0.0.28.jar",
+          "size": 33162,
+          "sha512": "4469e6eec095223b4c75dd291a453a1ac5b713176ebe4ea78a68d785d5a9fc208a185c702855fdf814bb32e9e9844b893f10508dd6ff9d848a8ca85a133e4df4",
+          "sha256": "945365adf330c3aaa4a61fffee4736616cb1650d07f07fee96ff7e72bae70c42",
+          "sha1": "c01c60a5e5b46ae606993eaf776e95c6d47846b8",
+          "md5": "26a30154d2cf86c04a254e72cc653c9f"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "data-sparky-jvm-sources.jar",
+          "url": "data-sparky-jvm-0.0.28-sources.jar",
+          "size": 5672,
+          "sha512": "3341187763a03d912f3649deee5b853ceafec5d2339ae1f87556606118cb93bd11e3c8dc77116f3ad390288494ea18fcbc5864d90aecdce927edd6d73324e5b0",
+          "sha256": "630a0d328e77f87acd9c1370c44860faabe87f996197eb6f55bed44fc30ce7f9",
+          "sha1": "a4b50b73209dd29175be0d1569accb3a0cb71936",
+          "md5": "9b420071e22fc30098f23818f975f898"
+        }
+      ]
+    }
+  ]
+}

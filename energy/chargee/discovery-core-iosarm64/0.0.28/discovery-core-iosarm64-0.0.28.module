@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../discovery-core/0.0.28/discovery-core-0.0.28.module",
+    "group": "energy.chargee",
+    "module": "discovery-core",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-logging",
+          "version": {
+            "requires": "0.0.28"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-core-iosArm64Main.klib",
+          "url": "discovery-core-iosarm64-0.0.28.klib",
+          "size": 31201,
+          "sha512": "00fd33ec9a23ac493b3d749abe58a9df2aed6e121fab16d18b18766f6acadf906243ef79dc5cf66131eae4ee4c52b32ff992afdedee333b4b0f8011c5c056a53",
+          "sha256": "faf7c87e06fa36bfe53e710fd9d91bf1bc516cfea5f5233af6839664c540faf0",
+          "sha1": "ee2a029dfda9da5a64e420bdf26e85e1a17e1b72",
+          "md5": "394e6b95c1f648203a9999c91667ca35"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "discovery-core-iosarm64-sources.jar",
+          "url": "discovery-core-iosarm64-0.0.28-sources.jar",
+          "size": 10313,
+          "sha512": "73208d77c34e3c918b32946151ea1d87248851f3ecd7f10634af23a742470805504c6766456c07d7991b63d4d4392b004ff82db356985f0d72620c1db9c0df63",
+          "sha256": "38502c9219812eaff18e225c30d0191168aee7186f3bf7da63ca1690eae84fa1",
+          "sha1": "3974720f46d53646fd1db2c8aa350dfeab517b7f",
+          "md5": "4e46b089bc6f1a26ced52c6f090f3d07"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-logging",
+          "version": {
+            "requires": "0.0.28"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-core-iosarm64-metadata.jar",
+          "url": "discovery-core-iosarm64-0.0.28-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "energy.chargee",
+    "module": "discovery-core",
+    "version": "0.0.28",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "energy.chargee",
+          "module": "core-logging",
+          "version": {
+            "requires": "0.0.28"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "discovery-core-metadata.jar",
+          "url": "discovery-core-0.0.28.jar",
+          "size": 6999,
+          "sha512": "2c98cc9d0d784d183c6d5628c68d6174656d710ee2fbb9399f279d57585d7dfdf5acbe272feafff4fe3dd57102bf1193fef9186beacb283b574a32bd77f187e1",
+          "sha256": "7b8c80207065bf950f738bb85011c611a4250b0efb5a7bf09b619f5c59107efa",
+          "sha1": "b48c06d6c7b1b3be8ac99a799a56e535875ab6dd",
+          "md5": "fd1a95a03908caf668feed135bf59293"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "discovery-core-kotlin-sources.jar",
+          "url": "discovery-core-0.0.28-sources.jar",
+          "size": 10313,
+          "sha512": "73208d77c34e3c918b32946151ea1d87248851f3ecd7f10634af23a742470805504c6766456c07d7991b63d4d4392b004ff82db356985f0d72620c1db9c0df63",
+          "sha256": "38502c9219812eaff18e225c30d0191168aee7186f3bf7da63ca1690eae84fa1",
+          "sha1": "3974720f46d53646fd1db2c8aa350dfeab517b7f",
+          "md5": "4e46b089bc6f1a26ced52c6f090f3d07"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iosarm64/0.0.28/discovery-core-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iosarm64/0.0.28/discovery-core-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iosarm64/0.0.28/discovery-core-iosarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iosarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iossimulatorarm64/0.0.28/discovery-core-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iossimulatorarm64/0.0.28/discovery-core-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iossimulatorarm64/0.0.28/discovery-core-iossimulatorarm64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iossimulatorarm64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iosx64/0.0.28/discovery-core-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iosx64/0.0.28/discovery-core-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../discovery-core-iosx64/0.0.28/discovery-core-iosx64-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-iosx64",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-core-jvm/0.0.28/discovery-core-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-core-jvm/0.0.28/discovery-core-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-jvm",
+        "version": "0.0.28"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../discovery-core-jvm/0.0.28/discovery-core-jvm-0.0.28.module",
+        "group": "energy.chargee",
+        "module": "discovery-core-jvm",
+        "version": "0.0.28"
+      }
+    }
+  ]
+}
